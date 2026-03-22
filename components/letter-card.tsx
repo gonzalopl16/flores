@@ -161,7 +161,7 @@ export default function LetterCard({ isOpen, onClose }: LetterCardProps) {
                     lineHeight: '1.55'
                   }}
                 >
-                  Desde que te conocí, mi mundo se llenó de color, cada día es una experiencia maravillosa pokhe aprendo cosas nuevas de ti, aunkhe sea solo un pokhito :'
+                  Desde que te conocí, mi mundo se llenó de color, cada día es una oportunidad de conocerte mas, aunkhe sea solo un pokhito :'
                 </p>
 
                 <p 
@@ -171,8 +171,8 @@ export default function LetterCard({ isOpen, onClose }: LetterCardProps) {
                     lineHeight: '1.6'
                   }}
                 >
-                  Se khe puedo ser despistado o incluso un poco raro, torpe, enfemo y F, pero se khe puedo contar contigo para todo, gracias por se mi socia en el crimen xd (Se khe puedo contar contigo para enterrar un cadaver)
-                  Quiero agradecerte por ser khomo eres, por tu paciencia, por tu apoyo incondicional y por hacerme sentir amado cada día. Khiero estar para tú siempre y khiero khentiendas khe siempre puedes contar conmigo :3
+                  Se khe puedo ser despistado o incluso un poco raro, torpe, enfemo y F, pero se khe puedo contar contigo para todo, gracias por ser mi socia en el crimen xd (Se khe puedo contar contigo para enterrar un cadaver)
+                  Quiero agradecerte por ser khomo eres, por tu paciencia, por tu apoyo incondicional y por hacerme sentir amado cada día. Khiero estar para tú siempre y ten por seguro khe puedes contar conmigo para lo khe sea :3
                 </p>
 
                 <p 
