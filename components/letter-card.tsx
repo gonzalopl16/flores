@@ -42,7 +42,7 @@ export default function LetterCard({ isOpen, onClose }: LetterCardProps) {
       aria-labelledby="letter-title"
     >
       <div
-        className="relative w-full max-w-2xl max-h-[98vh] sm:max-h-[92vh] overflow-y-auto overscroll-contain"
+        className="relative w-full max-w-2xl max-h-[98vh] sm:max-h-[92vh] overflow-y-auto overscroll-contain mx-auto"
         style={{
           paddingBottom: 'env(safe-area-inset-bottom, 0)',
           paddingTop: 'env(safe-area-inset-top, 0)',
@@ -172,6 +172,7 @@ export default function LetterCard({ isOpen, onClose }: LetterCardProps) {
                   }}
                 >
                   Se khe puedo ser despistado o incluso un poco raro, torpe, enfemo y F, pero se khe puedo contar contigo para todo, gracias por ser mi socia en el crimen xd (Se khe puedo contar contigo para enterrar un cadaver)
+                  <br />
                   Quiero agradecerte por ser khomo eres, por tu paciencia, por tu apoyo incondicional y por hacerme sentir amado cada día. Khiero estar para tú siempre y ten por seguro khe puedes contar conmigo para lo khe sea :3
                 </p>
 
@@ -183,6 +184,7 @@ export default function LetterCard({ isOpen, onClose }: LetterCardProps) {
                   }}
                 >
                   Que tu día sea bueno, disfruta de todo khe hagas y recuerda khe eres la mejor mishi tsundere otaku y re fujoshi xd
+                  <br />
                   Eres mi favorita. Siempre...
                 </p>
 
